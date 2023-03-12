@@ -1,1 +1,1 @@
-- Usecase
+- [Usecase](https://github.com/f-lab-edu/modu-ui-market/wiki/Usecase-(%EC%82%AC%EC%9A%A9%EC%9E%90-%EA%B8%B0%EB%8A%A5))
